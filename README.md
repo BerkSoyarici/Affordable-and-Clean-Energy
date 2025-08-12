@@ -1,1 +1,1 @@
-# Affordable-and-Clean-Energy
+# OpenHorizons
